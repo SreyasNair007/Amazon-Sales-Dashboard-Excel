@@ -33,7 +33,7 @@ The dashboard provides meaningful business insights through interactive visualiz
 
 ## Dashboard Preview
 
-![Amazon Sales Dashboard](Amazon_sales.png)
+![Amazon Sales Dashboard](Screenshot 2026-12-05 145819.png)
 
 ## Key Insights
 - Analyzes sales performance across four regions.
